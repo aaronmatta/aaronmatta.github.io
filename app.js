@@ -36,15 +36,15 @@ $("#search").addEventListener("input",e=>{query=e.target.value;limit=9;drawRepos
 $("#sort").addEventListener("change",e=>{order=e.target.value;drawRepos()});
 $("#repo-count").textContent=repos.length;
 const skills=[
-{icon:"JV",name:"Java",label:"Programación y aplicaciones",color:"#f3b77e",items:["Programación orientada a objetos y lógica de consola","Matrices, validación, puntuación y estructuras de datos","Proyectos académicos y documentación Java EE"],refs:["Sopa-De-Letras","MIRROR-IPC1F_2S2025"]},
+{icon:"JV",name:"Java",label:"Programación y aplicaciones",color:"#e2b4ea",items:["Programación orientada a objetos y lógica de consola","Matrices, validación, puntuación y estructuras de datos","Proyectos académicos y documentación Java EE"],refs:["Sopa-De-Letras","MIRROR-IPC1F_2S2025"]},
 {icon:"C#",name:"C# / .NET",label:"Backend y arquitectura",color:"#b7a6fc",items:["ASP.NET Core y API REST con GET y POST","Modelo-vista-controlador (MVC) y capas","Modelos, controladores y vistas Razor"],refs:["Actividad-11-de-Junio","Actividad-17-de-Junio"]},
-{icon:"JS",name:"JavaScript",label:"Frontend y backend",color:"#f6d86b",items:["Interacción web y manipulación de interfaz","React, Vite y Node.js","Rutas, controladores, autenticación y Express"],refs:["aaronmatta.github.io","PI_F-_Actividad4_Grupo7"]},
-{icon:"TS",name:"TypeScript",label:"Aplicaciones web",color:"#86c5fb",items:["Aplicaciones con código tipado","Gestión de datos y persistencia local","Integración documentada con Firebase y Google Calendar"],refs:["MyTasks"]},
-{icon:"<>",name:"HTML / CSS",label:"Maquetación y diseño web",color:"#f7a48d",items:["Estructura de páginas y componentes visuales","Estilos de navegación y catálogos","Interfaces interactivas para simulación"],refs:["NavbarEffect","Total-Technology","simulador-orga-0964"]},
-{icon:"C++",name:"C++",label:"Programación y algoritmos",color:"#90b9fd",items:["Programas de taller y lógica de programación","Compilación y trabajo con archivos fuente","Práctica de resolución de problemas"],refs:["Proyecto-MC1A"]},
-{icon:"PY",name:"Python",label:"Cómputo y lógica",color:"#f5d36f",items:["Uso de scripts dentro del proyecto ORGA","Apoyo a la práctica de informática y lógica computacional"],refs:["simulador-orga-0964"]},
-{icon:"SQL",name:"SQL",label:"Bases de datos",color:"#78d9c0",items:["Scripts SQL de backend académico","Modelado relacional y conexión de aplicación con datos","MySQL indicado en el perfil de GitHub"],refs:["PI_F-_Actividad4_Grupo7","aaronmatta"]},
-{icon:"NET",name:"Redes",label:"Infraestructura y simulación",color:"#91d5e9",items:["Diseño de topologías en Cisco Packet Tracer","Simulación de infraestructura de red","Entregables académicos en distintas fases"],refs:["PI_F-_ProyectoFinal_Grupo7"]}
+{icon:"JS",name:"JavaScript",label:"Frontend y backend",color:"#dcc1ff",items:["Interacción web y manipulación de interfaz","React, Vite y Node.js","Rutas, controladores, autenticación y Express"],refs:["aaronmatta.github.io","PI_F-_Actividad4_Grupo7"]},
+{icon:"TS",name:"TypeScript",label:"Aplicaciones web",color:"#adaaf9",items:["Aplicaciones con código tipado","Gestión de datos y persistencia local","Integración documentada con Firebase y Google Calendar"],refs:["MyTasks"]},
+{icon:"<>",name:"HTML / CSS",label:"Maquetación y diseño web",color:"#e9b6db",items:["Estructura de páginas y componentes visuales","Estilos de navegación y catálogos","Interfaces interactivas para simulación"],refs:["NavbarEffect","Total-Technology","simulador-orga-0964"]},
+{icon:"C++",name:"C++",label:"Programación y algoritmos",color:"#b3b4ff",items:["Programas de taller y lógica de programación","Compilación y trabajo con archivos fuente","Práctica de resolución de problemas"],refs:["Proyecto-MC1A"]},
+{icon:"PY",name:"Python",label:"Cómputo y lógica",color:"#d6baf5",items:["Uso de scripts dentro del proyecto ORGA","Apoyo a la práctica de informática y lógica computacional"],refs:["simulador-orga-0964"]},
+{icon:"SQL",name:"SQL",label:"Bases de datos",color:"#c8a5fa",items:["Scripts SQL de backend académico","Modelado relacional y conexión de aplicación con datos","MySQL indicado en el perfil de GitHub"],refs:["PI_F-_Actividad4_Grupo7","aaronmatta"]},
+{icon:"NET",name:"Redes",label:"Infraestructura y simulación",color:"#c0b3f9",items:["Diseño de topologías en Cisco Packet Tracer","Simulación de infraestructura de red","Entregables académicos en distintas fases"],refs:["PI_F-_ProyectoFinal_Grupo7"]}
 ];
 function drawSkills(){
  const box=$("#skills");
