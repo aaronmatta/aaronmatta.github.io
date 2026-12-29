@@ -1,14 +1,102 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/aaronmatta.github.io/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
-    <script type="module" crossorigin src="/aaronmatta.github.io/assets/index-DQOMcT9U.js"></script>
-    <link rel="stylesheet" crossorigin href="/aaronmatta.github.io/assets/index-DiwrgTda.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1019">
+  <meta name="description" content="Portafolio de Aarón Matta, estudiante de Ingeniería en Sistemas en Guatemala. Proyectos de software, programación y redes.">
+  <title>Aarón Matta — Portafolio de desarrollador</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#inicio">Ir al contenido</a>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Aarón Matta, inicio"><span class="brandmark"><span>&lt;</span>A<span>/&gt;</span></span><span>aaronmatta<span class="branddot">.</span></span></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="navigation">Menú <span>☰</span></button>
+    <nav id="navigation" aria-label="Navegación principal">
+      <a href="#inicio" class="active">Inicio</a><a href="#proyectos">Proyectos</a><a href="#habilidades">Habilidades</a><a href="#sobre-mi">Sobre mí</a>
+      <a class="nav-github" href="https://github.com/aaronmatta" target="_blank" rel="noopener">GitHub <span class="gh-icon" aria-hidden="true">◉</span></a>
+    </nav>
+  </div>
+</header>
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="line"></span> INGENIERÍA EN SISTEMAS · GUATEMALA</div>
+      <h1>Hola, soy<br><span>Aarón Matta.</span></h1>
+      <p class="hero-lead">Estudiante de ingeniería. Desarrollador en formación.</p>
+      <p class="hero-description">Construyo soluciones digitales, desde aplicaciones y APIs hasta simuladores educativos. Me gusta convertir problemas reales y conceptos de ingeniería en proyectos funcionales.</p>
+      <div class="hero-actions"><a class="btn primary" href="#proyectos">Explorar proyectos</a><a class="btn secondary" href="#sobre-mi">Conoce más sobre mí</a></div>
+      <div class="hero-meta"><span><span class="pin">◎</span> Guatemala</span><span><span class="book">▤</span> Universidad de San Carlos de Guatemala</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="workspace">
+        <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>aaronmatta / developer</span><span class="window-end">profile.ts</span></div>
+        <div class="workbody">
+          <div class="avatar-row"><div class="avatar"><span>AM</span><img src="https://avatars.githubusercontent.com/u/108369023?v=4" alt="Avatar de Aarón Matta en GitHub" onerror="this.remove()"></div><div><div class="profile-name">Aarón Matta</div><a href="https://github.com/aaronmatta" target="_blank" rel="noopener">@aaronmatta</a></div><span class="profile-tag">USAC</span></div>
+          <div class="codebox" aria-label="Perfil de desarrollo">
+            <div><b>01</b><span class="code-purple">const</span> developer = {</div>
+            <div><b>02</b>&nbsp; name: <span class="code-green">'Aarón Matta'</span>,</div>
+            <div><b>03</b>&nbsp; focus: [<span class="code-green">'Software'</span>, <span class="code-green">'Web'</span>],</div>
+            <div><b>04</b>&nbsp; learning: <span class="code-green">'Sistemas'</span>,</div>
+            <div><b>05</b>&nbsp; location: <span class="code-green">'Guatemala'</span></div>
+            <div><b>06</b>}; <span class="cursor"></span></div>
+          </div>
+          <div class="stats"><div><strong id="repo-count">24</strong><span>repos públicos</span></div><div><strong>9</strong><span>lenguajes y marcado</span></div><div><strong>2022</strong><span>repos desde</span></div></div>
+        </div>
+      </div>
+      <div class="visual-bottom"><span><i></i> github.com/aaronmatta</span><span>Datos revisados · dic. 2026</span></div>
+    </div>
+  </div>
+</section>
+<section class="section featured" id="proyectos">
+  <div class="wrap">
+    <div class="section-heading"><div><div class="eyebrow"><span class="line"></span> PROYECTOS</div><h2>De la idea al código.</h2><p>Una selección de proyectos que muestran distintas áreas de mi aprendizaje.</p></div><a class="text-link" href="#repositorios">Ver todos los repositorios</a></div>
+    <div class="featured-grid">
+      <article class="feature-card">
+        <div class="feature-art task-art"><div class="mini-window"><div class="mini-top"><span class="small-square">✓</span><strong>MyTasks</strong><span>Hoy</span></div><div class="mini-title">Mis tareas</div><div class="progress"><i></i></div><div class="mini-task"><span class="check checked">✓</span><span>Organizar pendientes</span></div><div class="mini-task"><span class="check"></span><span>Planificar la semana</span><span class="mini-date">Hoy</span></div><div class="mini-task"><span class="check"></span><span>Proyecto personal</span></div></div><span class="art-label">Representación ilustrativa</span></div>
+        <div class="feature-content"><div class="feature-kicker">PRODUCTIVIDAD · APLICACIÓN WEB</div><h3>MyTasks</h3><p>Gestor de tareas instalable con almacenamiento local, Firestore y una integración documentada con Google Calendar.</p><div class="tags"><span>TypeScript</span><span>Firebase</span><span>Vite</span></div><div class="feature-links"><a href="https://github.com/aaronmatta/MyTasks" target="_blank" rel="noopener">Ver código</a><a href="https://aaronmatta.github.io/MyTasks/" target="_blank" rel="noopener">Abrir proyecto</a></div></div>
+      </article>
+      <article class="feature-card">
+        <div class="feature-art logic-art"><div class="logic-window"><div class="logic-header"><span>ORGA 0964</span><span class="logic-chip">Lógica digital</span></div><div class="logic-grid"><div class="logic-input"><span>A</span><span>B</span></div><div class="gate"><span>AND</span><i></i></div><div class="logic-output"><span>Y = A · B</span><span class="logic-result">1</span></div></div><div class="logic-table"><span>A</span><span>B</span><span>Y</span><span>0</span><span>1</span><span>0</span><span>1</span><span>1</span><span class="one">1</span></div></div><span class="art-label">Representación ilustrativa</span></div>
+        <div class="feature-content"><div class="feature-kicker">EDUCACIÓN · ORGANIZACIÓN COMPUTACIONAL</div><h3>Simulador ORGA 0964</h3><p>Laboratorio interactivo de lógica digital y sistemas numéricos con entradas editables y procedimientos paso a paso.</p><div class="tags"><span>HTML</span><span>JavaScript</span><span>Python</span></div><div class="feature-links"><a href="https://github.com/aaronmatta/simulador-orga-0964" target="_blank" rel="noopener">Ver código</a><a href="https://aaronmatta.github.io/simulador-orga-0964/" target="_blank" rel="noopener">Abrir proyecto</a></div></div>
+      </article>
+      <article class="feature-card">
+        <div class="feature-art network-art"><div class="network-window"><div class="network-node core">ROUTER</div><div class="network-line vertical"></div><div class="network-node switch">SWITCH</div><div class="network-line horizontal"></div><div class="network-bottom"><div><span class="net-icon">▣</span>Servidor</div><div><span class="net-icon">▰</span>Cliente 1</div><div><span class="net-icon">▰</span>Cliente 2</div></div></div><span class="art-label">Representación ilustrativa</span></div>
+        <div class="feature-content"><div class="feature-kicker">INFRAESTRUCTURA · PROYECTO GRUPAL</div><h3>Proyecto final de redes</h3><p>Diseño y simulación de una infraestructura de red mediante Cisco Packet Tracer. Entregables de ambas fases.</p><div class="tags"><span>Packet Tracer</span><span>Redes</span></div><div class="feature-links"><a href="https://github.com/aaronmatta/PI_F-_ProyectoFinal_Grupo7" target="_blank" rel="noopener">Ver repositorio</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section repository-section" id="repositorios">
+  <div class="wrap">
+    <div class="section-heading compact"><div><h2>Todos los repositorios</h2><p>Explora mi trabajo público en GitHub, incluyendo ejercicios y proyectos iniciales.</p></div><a class="text-link" href="https://github.com/aaronmatta?tab=repositories" target="_blank" rel="noopener">Ver en GitHub</a></div>
+    <div class="controls"><div class="filters" id="filters" role="group" aria-label="Filtrar por categoría"></div><label class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar proyecto o tecnología…" aria-label="Buscar repositorios"></label></div>
+    <div class="results-row"><span id="result-count" role="status"></span><label class="sort-label">Ordenar por <select id="sort"><option value="recent">Más recientes</option><option value="name">Nombre A–Z</option></select></label></div>
+    <div class="repo-grid" id="repo-grid"></div>
+    <div class="load-row"><button class="btn secondary" id="show-more">Mostrar todos los repositorios</button></div>
+    <div class="source-note">Repositorio público y README consultados el 29 de diciembre de 2026. Los proyectos sin código publicado se identifican como documentación o pruebas.</div>
+  </div>
+</section>
+<section class="section skills-section" id="habilidades">
+  <div class="wrap">
+    <div class="section-heading"><div><div class="eyebrow"><span class="line"></span> STACK TECNOLÓGICO</div><h2>Habilidades técnicas.</h2><p>Lenguajes, frameworks y herramientas que he utilizado o estudiado durante mi formación.</p></div></div>
+    <div class="skills-grid" id="skills"></div>
+    <div class="toolbox"><div><h3>Herramientas y conocimientos complementarios</h3><p>Tecnologías identificadas en los repositorios y el perfil de GitHub.</p></div><div class="tool-tags"><span>Git</span><span>GitHub</span><span>Vite</span><span>NetBeans</span><span>Playwright</span><span>Firebase</span><span>MySQL</span><span>MongoDB</span><span>Oracle</span><span>Bootstrap</span><span>Cisco Packet Tracer</span></div></div>
+    <p class="source-note">Las habilidades se describen por experiencia práctica y documentación de proyectos; no representan una certificación ni una medición de dominio.</p>
+  </div>
+</section>
+<section class="section about-section" id="sobre-mi">
+  <div class="wrap about-grid">
+    <div class="about-left"><div class="eyebrow"><span class="line"></span> SOBRE MÍ</div><h2>Aprender, construir<br>y seguir mejorando.</h2><p>Soy Gerson Aarón Matta Aguilar, estudiante de Ingeniería en Sistemas en la Universidad de San Carlos de Guatemala. Mi formación combina programación, estructuras de datos, desarrollo web, bases de datos, lógica digital y redes.</p><p>Desarrollo proyectos académicos y personales para aplicar lo aprendido, explorar nuevas herramientas y hacer que la tecnología sea más útil. Mi portafolio reúne ese recorrido, desde los primeros ejercicios hasta aplicaciones y simuladores más completos.</p><a class="btn primary" href="https://github.com/aaronmatta" target="_blank" rel="noopener">Visita mi perfil de GitHub</a></div>
+    <div class="about-details"><div class="detail-row"><div class="detail-icon">▤</div><div><span>Formación</span><strong>Ingeniería en Sistemas</strong><p>Universidad de San Carlos de Guatemala</p></div></div><div class="detail-row"><div class="detail-icon">◎</div><div><span>Ubicación</span><strong>Guatemala</strong><p>Centroamérica</p></div></div><div class="detail-row"><div class="detail-icon">&lt;/&gt;</div><div><span>Intereses técnicos</span><strong>Desarrollo de software</strong><p>Aplicaciones, APIs, lógica digital y redes</p></div></div><div class="detail-row"><div class="detail-icon">◉</div><div><span>GitHub</span><strong>aaronmatta</strong><p>Proyectos, ejercicios y documentación</p></div></div></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-content"><a class="brand" href="#inicio"><span class="brandmark"><span>&lt;</span>A<span>/&gt;</span></span><span>Aarón Matta<span class="branddot">.</span></span></a><span>© 2026 Aarón Matta · Guatemala</span><a href="https://github.com/aaronmatta" target="_blank" rel="noopener">GitHub / aaronmatta</a></div></footer>
+<script src="./repos.js"></script>
+<script src="./app.js"></script>
+</body>
 </html>
